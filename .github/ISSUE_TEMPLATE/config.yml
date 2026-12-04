@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Usage questions (Discussions)
+    url: https://github.com/iBoysoft-Tim/iBoysoft-Cleaner-Windows/discussions
+    about: Ask how to use iBoysoft Cleaner for Windows. Enable Discussions in the repository settings first.
+  - name: Help documentation
+    url: https://www.m3datarecovery.com/windows-cleaner/help.html
+    about: Read the Help documentation to solve common problems quickly
+  - name: Report a security vulnerability
+    url: https://github.com/iBoysoft-Tim/iBoysoft-Cleaner-Windows/blob/main/SECURITY.md
+    about: Report vulnerabilities privately, not in a public issue
