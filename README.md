@@ -19,7 +19,7 @@ iBoysoft Cleaner for Windows is a PC cleaner and optimizer for Windows. It helps
 
 ## How do I install it and get started?
 
-1. Download the installer from this repository's [latest GitHub Release](https://github.com/iBoysoft-Tim/iBoysoft-Cleaner-Windows/releases/latest) or the [download center](https://www.m3datarecovery.com/download/).
+1. Download the installer from this repository's [latest GitHub Release](https://github.com/iBoysoft/iBoysoft-Cleaner-Windows/releases/latest) or the [download center](https://www.m3datarecovery.com/download/).
 2. Run the installer on a Windows PC. Use the Windows version only; the Mac installer and license do not work on Windows.
 3. Start a scan, review the categories and details, and select what to clean.
 4. Open the [Help page](https://www.m3datarecovery.com/windows-cleaner/help.html) if a step is unclear.
@@ -41,11 +41,11 @@ Both product pages say the free version cleans up to 1 GB per day and allows 3 A
 
 Download the Windows installer from this repository's latest GitHub Release:
 
-<https://github.com/iBoysoft-Tim/iBoysoft-Cleaner-Windows/releases/latest/download/iBoysoft_Cleaner_Setup.exe>
+<https://github.com/iBoysoft/iBoysoft-Cleaner-Windows/releases/latest/download/iBoysoft_Cleaner_Setup.exe>
 
 Alternative official download: <https://download.iboysoft.com/download/downloadfile.php?p=wincleaner&d=download_page>
 
-Previous versions, if any, are also available on the [Releases](https://github.com/iBoysoft-Tim/iBoysoft-Cleaner-Windows/releases) page.
+Previous versions, if any, are also available on the [Releases](https://github.com/iBoysoft/iBoysoft-Cleaner-Windows/releases) page.
 
 ### Version history
 

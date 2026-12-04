@@ -20,7 +20,7 @@
 
 ## 怎么安装和开始使用？
 
-1. 从本仓库的 [最新 GitHub Release](https://github.com/iBoysoft-Tim/iBoysoft-Cleaner-Windows/releases/latest) 或[下载中心](https://aibotech.cn/download/)获取安装包。
+1. 从本仓库的 [最新 GitHub Release](https://github.com/iBoysoft/iBoysoft-Cleaner-Windows/releases/latest) 或[下载中心](https://aibotech.cn/download/)获取安装包。
 2. 只使用 Windows 版安装包，Mac 版安装包和授权不能在 Windows 上使用。
 3. 启动后开始扫描，查看分类和明细，勾选要清理的项目。
 4. 步骤不清楚时，请查看[帮助文档](https://aibotech.cn/windows-cleaner/online-help.html)。
@@ -42,11 +42,11 @@
 
 下载本仓库最新 GitHub Release 中的安装包：
 
-<https://github.com/iBoysoft-Tim/iBoysoft-Cleaner-Windows/releases/latest/download/Chiyou_Cleaner_Setup_ZH.exe>
+<https://github.com/iBoysoft/iBoysoft-Cleaner-Windows/releases/latest/download/Chiyou_Cleaner_Setup_ZH.exe>
 
 备用官方下载：<https://aibotech.cn/download/downloadfile.php?p=wincleaner&d=download_page&a=9997>
 
-以往版本（如有）也在 [Releases](https://github.com/iBoysoft-Tim/iBoysoft-Cleaner-Windows/releases) 页面。
+以往版本（如有）也在 [Releases](https://github.com/iBoysoft/iBoysoft-Cleaner-Windows/releases) 页面。
 
 ### 版本历史
 
