@@ -4,7 +4,7 @@
 
 iBoysoft Cleaner for Windows is a PC cleaner and optimizer for Windows. It helps you scan and remove system junk, analyze disk space, manage apps and startup items, and free memory. You review the scan results first, then choose what to clean.
 
-[Product page](https://www.m3datarecovery.com/windows-cleaner/) · [Help](https://www.m3datarecovery.com/windows-cleaner/help.html) · [Version history](https://www.m3datarecovery.com/windows-cleaner/upgrade-history.html) · [Download](https://download.iboysoft.com/download/downloadfile.php?p=wincleaner&d=download_page)
+[Product page](https://www.m3datarecovery.com/windows-cleaner/) · [Help](https://www.m3datarecovery.com/windows-cleaner/help.html) · [Version history](https://www.m3datarecovery.com/windows-cleaner/upgrade-history.html) · [Download](https://download.iboysoft.com/download/downloadfile.php?p=wincleaner&d=download_page) · [Tutorials](docs/tutorials/README.md)
 
 > This repository holds documentation, an agent skill, and community files. It is not the source code of the product.
 
@@ -23,6 +23,19 @@ iBoysoft Cleaner for Windows is a PC cleaner and optimizer for Windows. It helps
 2. Run the installer on a Windows PC. Use the Windows version only; the Mac installer and license do not work on Windows.
 3. Start a scan, review the categories and details, and select what to clean.
 4. Open the [Help page](https://www.m3datarecovery.com/windows-cleaner/help.html) if a step is unclear.
+
+
+## Where can I find Windows cleanup tutorials?
+
+Step-by-step guides for common Windows 11 and Windows 10 cleanup tasks, including built-in methods and iBoysoft Cleaner for Windows, are in [docs/tutorials](docs/tutorials/README.md):
+
+- [How do I free up disk space on Windows 11 or Windows 10?](docs/tutorials/how-to-free-up-disk-space-windows.md)
+- [How do I delete temporary files on Windows?](docs/tutorials/how-to-delete-temporary-files-windows.md)
+- [How do I clean the Windows Update cache?](docs/tutorials/how-to-clean-windows-update-cache.md)
+- [How do I find large files on Windows?](docs/tutorials/how-to-find-large-files-windows.md)
+- [How do I disable startup programs on Windows?](docs/tutorials/how-to-disable-startup-programs-windows.md)
+- [How do I uninstall programs and leftovers on Windows?](docs/tutorials/how-to-uninstall-programs-and-leftovers-windows.md)
+- [How do I clean WeChat or QQ cache on a Windows PC?](docs/tutorials/how-to-clean-wechat-qq-cache-windows.md)
 
 ## Which Windows versions are supported?
 

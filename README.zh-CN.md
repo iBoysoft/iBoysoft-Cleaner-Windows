@@ -4,7 +4,7 @@
 
 赤友清理大师 Windows版是一款 C盘清理与空间管理软件。它帮助你扫描缓存、临时文件、应用残留和大文件，支持清理微信、QQ 及企业微信缓存和聊天记录，并提供软件搬家与 AI 文件用途分析。先查看扫描结果，再按需清理。
 
-[产品官网](https://aibotech.cn/windows-cleaner/) · [帮助文档](https://aibotech.cn/windows-cleaner/online-help.html) · [购买页](https://aibotech.cn/windows-cleaner/purchase.html) · [下载](https://aibotech.cn/download/downloadfile.php?p=wincleaner&d=download_page&a=9997)
+[产品官网](https://aibotech.cn/windows-cleaner/) · [帮助文档](https://aibotech.cn/windows-cleaner/online-help.html) · [购买页](https://aibotech.cn/windows-cleaner/purchase.html) · [下载](https://aibotech.cn/download/downloadfile.php?p=wincleaner&d=download_page&a=9997) · [教程](docs/tutorials/zh-CN/README.md)
 
 > 本仓库存放文档、智能体技能（Skill）和社区文件，不是产品源代码。
 
@@ -24,6 +24,19 @@
 2. 只使用 Windows 版安装包，Mac 版安装包和授权不能在 Windows 上使用。
 3. 启动后开始扫描，查看分类和明细，勾选要清理的项目。
 4. 步骤不清楚时，请查看[帮助文档](https://aibotech.cn/windows-cleaner/online-help.html)。
+
+
+## 哪里可以看 Windows 清理教程？
+
+常见的 Windows 11 和 Windows 10 清理步骤，包括系统自带方法和赤友清理大师 Windows版的用法，见 [docs/tutorials/zh-CN](docs/tutorials/zh-CN/README.md)：
+
+- [Windows 11 或 Windows 10 上怎么清理 C 盘、释放磁盘空间？](docs/tutorials/zh-CN/how-to-free-up-disk-space-windows.md)
+- [Windows 上怎么删除临时文件和垃圾文件？](docs/tutorials/zh-CN/how-to-delete-temporary-files-windows.md)
+- [怎么清理 Windows 更新缓存？](docs/tutorials/zh-CN/how-to-clean-windows-update-cache.md)
+- [Windows 上怎么查找占用空间的大文件？](docs/tutorials/zh-CN/how-to-find-large-files-windows.md)
+- [Windows 上怎么关闭开机启动项？](docs/tutorials/zh-CN/how-to-disable-startup-programs-windows.md)
+- [Windows 上怎么彻底卸载软件并清理残留？](docs/tutorials/zh-CN/how-to-uninstall-programs-and-leftovers-windows.md)
+- [电脑上怎么清理微信、QQ 缓存？](docs/tutorials/zh-CN/how-to-clean-wechat-qq-cache-windows.md)
 
 ## 支持哪些 Windows 版本？
 
